@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ElevateHER</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><h1>ElevateHER</h1></header>
+  <nav>
+    <a href="#learn">Learn</a>
+    <a href="#work">Work</a>
+    <a href="#network">Network</a>
+    <a href="#testimonials">Voices</a>
+    <a href="#help">Help</a>
+  </nav>
+
+  <main>
+    <!-- Learn Section -->
+    <section id="learn">
+      <h2>Learn</h2>
+      <p>Explore courses on digital skills, legal rights, and self-defense:</p>
+      <ul>
+        <li><strong>Digital Skills 101</strong> – Learn basic computer and internet skills</li>
+        <li><strong>Legal Literacy for Women</strong> – Know your rights</li>
+        <li><strong>Self-Defense Basics</strong> – Videos and tutorials (Coming Soon)</li>
+      </ul>
+      <button>Enroll Now</button>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work">
+      <h2>Work</h2>
+      <form action="/apply" method="POST" enctype="multipart/form-data">
+        <label>Select Job:</label>
+        <select name="job" required>
+          <option value="Developer">Developer</option>
+          <option value="Designer">Designer</option>
+        </select>
+        <input type="file" name="resume" required />
+        <button type="submit">Apply</button>
+      </form>
+
+      <div class="job-board">
+        <h3>Current Openings</h3>
+        <ul>
+          <li><strong>Frontend Developer</strong> - Remote (Apply by May 30)</li>
+          <li><strong>Graphic Designer</strong> - Freelance (Apply by June 5)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Report a Problem -->
+    <section id="report-problem">
+      <div class="report-container">
+        <h2>Report a Problem</h2>
+        <form action="/report" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <textarea name="issue" rows="5" placeholder="Describe the problem you're facing..." required></textarea>
+          <button type="submit">Submit Report</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Network Section -->
+    <section id="network">
+      <h2>Network</h2>
+      <form action="/forum" method="POST">
+        <textarea name="message" placeholder="Share your message..." required></textarea>
+        <button type="submit">Post</button>
+      </form>
+      <div class="forum-feed">
+        <h3>Community Messages</h3>
+        <p><strong>Aditi:</strong> Just finished a digital skills course, it was so helpful!</p>
+        <p><strong>Neha:</strong> Looking for remote work in content writing. DM me!</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="about-container">
+        <h2>Empowering Women, Empowering the World</h2>
+        <p>Women empowerment is the cornerstone of an inclusive and progressive society. It enables women to participate fully in all aspects of life — education, employment, leadership, and personal well-being.</p>
+        <p>By breaking barriers and creating equal opportunities, we not only uplift women but transform communities and future generations.</p>
+        <p><strong>SHE Connect</strong> is a platform dedicated to this cause — offering access to skills, jobs, support networks, and vital resources for every woman to thrive and lead with confidence.</p>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <h2>Voices of Change</h2>
+      <blockquote>"Thanks to ElevateHER, I landed my first freelance design gig!" – Riya K.</blockquote>
+      <blockquote>"The community here is so supportive. I finally feel heard." – Sunita M.</blockquote>
+    </section>
+
+    <!-- Help Section -->
+    <section id="help">
+      <h2>Help & Support</h2>
+      <form action="/report" method="POST">
+        <textarea name="issue" placeholder="Describe your issue..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p>Need immediate help? <a href="tel:+1800123456">Call our 24/7 helpline</a></p>
+    </section>
+
+    <!-- Optional: Live Chat Support Placeholder -->
+    <section id="chat-support">
+      <h2>Live Support</h2>
+      <p>Need instant help? Start a chat with our support team. (Coming Soon)</p>
+    </section>
+
+    <!-- Optional: Login / Signup -->
+    <section id="auth">
+      <h2>Join ElevateHER</h2>
+      <form action="/signup" method="POST">
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="password" name="password" placeholder="Create a Password" required />
+        <button type="submit">Sign Up</button>
+      </form>
+      <p>Already a member? <a href="/login">Log in here</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ElevateHER</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
